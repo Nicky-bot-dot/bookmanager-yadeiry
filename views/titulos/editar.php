@@ -32,7 +32,7 @@ require_once '../../includes/header.php';
 <form method="POST">
 
     <div class="mb-3">
-        <label>Título</label>
+        <label for="titulo">Título</label>
 
         <input
             type="text"
@@ -44,7 +44,7 @@ require_once '../../includes/header.php';
     </div>
 
     <div class="mb-3">
-        <label>Tipo</label>
+        <label for="tipo">Tipo</label>
 
         <input
             type="text"
@@ -57,7 +57,7 @@ require_once '../../includes/header.php';
 
     <div class="mb-3">
 
-        <label>Publicador</label>
+        <label for="id_pub">Publicador</label>
 
         <select name="id_pub" class="form-select">
 
@@ -77,7 +77,7 @@ require_once '../../includes/header.php';
     </div>
 
     <div class="mb-3">
-        <label>Precio</label>
+        <label for="precio">Precio</label>
 
         <input
             type="number"
@@ -89,7 +89,7 @@ require_once '../../includes/header.php';
     </div>
 
     <div class="mb-3">
-        <label>Avance</label>
+        <label for="avance">Avance</label>
 
         <input
             type="number"
@@ -100,7 +100,7 @@ require_once '../../includes/header.php';
     </div>
 
     <div class="mb-3">
-        <label>Total Ventas</label>
+        <label for="total_ventas">Total Ventas</label>
 
         <input
             type="number"
@@ -111,7 +111,7 @@ require_once '../../includes/header.php';
     </div>
 
     <div class="mb-3">
-        <label>Notas</label>
+        <label for="notas">Notas</label>
 
         <textarea
             name="notas"
@@ -121,7 +121,7 @@ require_once '../../includes/header.php';
     </div>
 
     <div class="mb-3">
-        <label>Fecha Publicación</label>
+        <label for="fecha_pub">Fecha Publicación</label>
 
         <input
             type="date"
@@ -133,7 +133,7 @@ require_once '../../includes/header.php';
 
     <div class="mb-3">
 
-        <label>Contrato</label>
+        <label for="contrato">Contrato</label>
 
         <select
             name="contrato"
@@ -150,7 +150,7 @@ require_once '../../includes/header.php';
 
     </div>
 
-    <button class="btn btn-primary">
+    <button type="submit" class="btn btn-primary">
         Actualizar
     </button>
 

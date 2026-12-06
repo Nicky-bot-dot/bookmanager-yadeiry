@@ -48,7 +48,7 @@ $tiendas = $tienda->getAll();
 
         |
 
-        <a href="eliminar.php?id=<?= $fila['id_tienda']; ?>" class="btn btn-danger btn-sm">
+        <a href="eliminar.php?id=<?= $fila['id_tienda']; ?>" class="btn btn-danger btn-sm" onclick="return confirm('¿Eliminar este registro?')">
             Eliminar
         </a>
 

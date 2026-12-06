@@ -21,23 +21,47 @@ if($_SERVER["REQUEST_METHOD"]=="POST")
 
 <form method="POST">
 
-    <input type="text" name="id_tienda" placeholder="ID" required><br>
+    <div class="mb-3">
+        <label for="id_tienda">ID</label>
+        <input type="text" name="id_tienda" class="form-control" required>
+    </div>
+    
+    <div class="mb-3">
+        <label for="nombre_tienda">Nombre</label>
+        <input type="text" name="nombre_tienda" class="form-control" required>
+    </div>
+    
+    <div class="mb-3">
+        <label for="direcc_tienda">Dirección</label>
+        <input type="text" name="direcc_tienda" class="form-control" required>
+    </div>
+    
+    <div class="mb-3">
+        <label for="ciudad">Ciudad</label>
+        <input type="text" name="ciudad" class="form-control" required>
+    </div>
 
-    <input type="text" name="nombre_tienda" placeholder="Nombre" required><br>
+    <div class="mb-3">
+        <label for="estado">Estado</label>
+        <input type="text" name="estado" class="form-control" required>
+    </div>
 
-    <input type="text" name="direcc_tienda" placeholder="Dirección" required><br>
+    <div class="mb-3">
+        <label for="pais">País</label>
+        <input type="text" name="pais" class="form-control" required>
+    </div>
 
-    <input type="text" name="ciudad" placeholder="Ciudad" required><br>
+    <div class="mb-3">
+        <label for="cod_postal">Código Postal</label>
+        <input type="text" name="cod_postal" class="form-control" required>
+    </div>
 
-    <input type="text" name="estado" placeholder="Estado" required><br>
+    <div class="mb-3">
+        <label for="terminos">Términos</label>
+        <input type="text" name="terminos" class="form-control" required>
+    </div>
 
-    <input type="text" name="pais" placeholder="País" required><br>
-
-    <input type="text" name="cod_postal" placeholder="Código Postal" required><br>
-
-    <input type="text" name="terminos" placeholder="Términos" required><br>
-
-    <button type="submit">
+    <button type="submit" class="btn btn-success">
         Guardar
     </button>
 

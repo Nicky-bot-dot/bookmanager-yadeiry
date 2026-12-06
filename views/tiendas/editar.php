@@ -24,49 +24,78 @@ if($_SERVER["REQUEST_METHOD"]=="POST")
 
 <form method="POST">
 
-    <input
+    <div class="mb-3">
+        <label for="nombre_tienda">Nombre</label>
+        <input
         type="text"
         name="nombre_tienda"
         value="<?= $registro['nombre_tienda']; ?>"
-    ><br>
+        class="form-control"
+        >
+    </div>
+    
 
-    <input
+    <div class="mb-3">
+        <label for="direcc_tienda">Dirección</label>
+        <input
         type="text"
         name="direcc_tienda"
         value="<?= $registro['direcc_tienda']; ?>"
-    ><br>
-
-    <input
+        class="form-control"
+        >
+    </div>
+    
+    <div class="mb-3">
+        <label for="ciudad">Ciudad</label>
+        <input
         type="text"
         name="ciudad"
         value="<?= $registro['ciudad']; ?>"
-    ><br>
+        class="form-control"
+        >
+    </div>
 
-    <input
+    <div class="mb-3">
+        <label for="estado">Estado</label>
+        <input
         type="text"
         name="estado"
         value="<?= $registro['estado']; ?>"
-    ><br>
-
-    <input
+        class="form-control"
+        >
+    </div>
+    
+    <div class="mb-3">
+        <label for="pais">País</label>
+        <input
         type="text"
         name="pais"
         value="<?= $registro['pais']; ?>"
-    ><br>
-
-    <input
+        class="form-control"
+        >
+    </div>
+    
+    <div class="mb-3">
+        <label for="cod_postal">Código Postal</label>
+        <input
         type="text"
         name="cod_postal"
         value="<?= $registro['cod_postal']; ?>"
-    ><br>
+        class="form-control"
+        >
+    </div>
 
-    <input
+    <div class="mb-3">
+        <label for="terminos">Términos</label>
+        <input
         type="text"
         name="terminos"
         value="<?= $registro['terminos']; ?>"
-    ><br>
+        class="form-control"
+        >
+    </div>
 
-    <button type="submit">
+    <button type="submit" class="btn btn-primary">
         Actualizar
     </button>
 
