@@ -5,7 +5,7 @@ class Database
     private $host = "localhost";
     private $dbname = "dblibreria";
     private $user = "root";
-    private $password = "";
+    private $password = "YadeNic1105.";
     private $conn;
 
     public function connect()
@@ -32,3 +32,4 @@ class Database
         }
     }
 }
+
